@@ -1,5 +1,6 @@
-<!-- This is the markdown template for the final project of the Building AI course, created by Reaktor Innovations and University of Helsinki. -->
 # Smart Office Inventory Assistant
+<!-- This is the markdown template for the final project of the Building AI course, created by Reaktor Innovations and University of Helsinki. -->
+
 Final project for the Building AI course. Building AI course project.
 ## Summary
 An AI-assisted inventory system for office supplies (kitchen, stationery, IT equipment, medicine) that tracks stock via barcode scanning, automatically generates reorder lists when items run low, and searches for the best current prices from suppliers before reordering.
